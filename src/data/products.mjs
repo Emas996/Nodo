@@ -33,7 +33,7 @@ export const products = [
   {
     id: 'cime-prezione',
     name: 'Cime Preziose',
-    featured: false,
+    featured: true,
     preorder: true,
     description: 'A little landscape for your everyday treasures. A mountain-shaped jewellery holder with sculpted peaks for rings and bracelets, and a tray for the pieces you love.',
     detail: 'Mountain-inspired silhouette · Jewellery tray · Available to pre-order',
