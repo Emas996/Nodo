@@ -108,19 +108,20 @@ for (const [route, html] of pages) {
   if (route === '/' || route === '/products') {
     const products = [...html.matchAll(/<[a-z][\w:-]*\b[^>]*>/gi)]
       .filter(match => (attributes(match[0]).class || '').split(/\s+/).includes('product'));
-    assert.equal(products.length, catalogue.length, `${route}: expected every catalogue product`);
+    const expected = route === '/' ? catalogue.filter(p => p.featured !== false) : catalogue;
+    assert.equal(products.length, expected.length, `${route}: expected every catalogue product`);
     const names = products.map(match => {
       const remaining = html.slice(match.index + match[0].length);
       const name = textContent(remaining.match(/<h[2-6]\b[^>]*>([\s\S]*?)<\/h[2-6]>/i)?.[1] || '');
       assert.ok(name, `${route}: product name heading missing`);
       return name;
     });
-    assert.equal(new Set(names).size, catalogue.length, `${route}: product names must be distinct`);
+    assert.equal(new Set(names).size, expected.length, `${route}: product names must be distinct`);
     productNames.set(route, names.sort());
   }
 }
 
-assert.deepEqual(productNames.get('/'), productNames.get('/products'), 'Home and Products must show the same products');
+assert.ok(productNames.get('/').every(name => productNames.get('/products').includes(name)), 'Featured products must exist in the catalogue');
 assert.ok(imageCount > 0, 'Product imagery missing');
 assert.ok(etsyCount >= 4, 'Product Etsy links missing');
 

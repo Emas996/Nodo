@@ -30,4 +30,38 @@ export const products = [
     sourceUrl: 'https://www.etsy.com/listing/4593932689/bookends-and-bookmark-holders',
     shopUrl: 'https://www.etsy.com/it/listing/4593932689/ferma-libri-e-porta-segnalibri',
   },
+  {
+    id: 'cime-prezione',
+    name: 'Cime Preziose',
+    featured: false,
+    preorder: true,
+    description: 'A little landscape for your everyday treasures. A mountain-shaped jewellery holder with sculpted peaks for rings and bracelets, and a tray for the pieces you love.',
+    detail: 'Mountain-inspired silhouette · Jewellery tray · Available to pre-order',
+    image: 'cime-prezione',
+    alt: 'Brown mountain-shaped jewellery holder with faceted peaks and an integrated tray.',
+    secondaryImage: 'cime-prezione-styled',
+    secondaryAlt: 'Brown and grey mountain jewellery holders displaying rings, bracelets and accessories.',
+    secondaryCaption: 'A place for your everyday treasures. Accessories not included.',
+    gallery: [
+      { image: 'cime-prezione-colours', alt: 'Close-up of the faceted mountain shapes in brown, peach and grey.' },
+      { image: 'cime-prezione-detail', alt: 'Detail of the brown mountain peaks and their geometric surfaces.' },
+    ],
+  },
+];
+
+export const featuredProducts = products.filter(product => product.featured !== false);
+
+export const christmasProducts = [
+  {
+    id: 'clicko', name: 'Clicko', image: 'clicko',
+    alt: 'Gift-box-shaped clickers in red and white and green and red, with bows and small chains.',
+    description: 'A little gift with a satisfying click. A gift-box-shaped clicker, finished with a festive bow.',
+    detailImage: 'clicko-detail',
+    detailAlt: 'An open green Clicko showing its mechanical switch beside the red-bow lid.',
+  },
+  {
+    id: 'nevo', name: 'Nevo', image: 'nevo',
+    alt: 'Layered white snowflake ornaments with red and green details and ribbons for hanging on the Christmas tree.',
+    description: 'A little winter for your tree. A snowflake ornament to hang among the lights and bring a festive touch to your home.',
+  },
 ];
