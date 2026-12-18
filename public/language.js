@@ -1,5 +1,14 @@
 // Original strings are retained so switching languages is reversible.
 const translations = {
+'Ribbed vases and sculptural reindeer together in ivory, sand and copper.':'Vasi a coste e renne scultoree insieme nei colori avorio, sabbia e rame.',
+'Three sculptural ribbed reindeer in copper, ivory and sand.':'Tre renne scultoree a coste nei colori rame, avorio e sabbia.',
+'Sculptural vases and decorative reindeer with soft curves and flowing ribs. A collection of forms that brings texture and character to your favourite spaces.':'Vasi scultorei e renne decorative dalle curve morbide e dalle coste sinuose. Una collezione di forme che dona materia e carattere ai tuoi spazi preferiti.',
+
+'Sculptural vases with soft curves and flowing ribs. A collection of decorative forms that brings texture and character to your favourite spaces.':'Vasi scultorei dalle curve morbide e dalle coste sinuose. Una collezione di forme decorative che dona materia e carattere ai tuoi spazi preferiti.',
+'Sculptural shapes · Ribbed surfaces · Available to pre-order':'Forme scultoree · Superfici a coste · Disponibile su prenotazione',
+'The bases of four ribbed decorative vases with the Nōdo logo.':'Le basi di quattro vasi decorativi a coste con il logo Nōdo.',
+'The Nōdo signature, down to the smallest detail.':'La firma Nōdo, fino al più piccolo dettaglio.',
+
 'Skip to content':'Vai al contenuto','Products':'Prodotti','About Us':'Chi siamo','Main navigation':'Navigazione principale','Footer navigation':'Navigazione nel piè di pagina','Nōdo — Home':'Nōdo — Pagina iniziale',
 'Useful Things,':'Oggetti utili,','Made a Little Different.':'Con un tocco diverso.','Useful Things.':'Oggetti utili.','Made a Little':'Con un tocco','Different.':'diverso.','Designed to be part of your everyday.':'Pensati per accompagnarti ogni giorno.','Back to top ↑':'Torna in alto ↑','Independent design,':'Design indipendente,','everyday objects':'Oggetti quotidiani.','Three ribbed vases in ivory, sand and copper':'Tre vasi a coste nei colori avorio, sabbia e rame',
 'Designed by Nōdo':'Progettato da Nōdo','Thoughtfully designed objects for everyday living.':'Oggetti progettati con cura per la vita di ogni giorno.','Designed and 3D printed by Nōdo.':'Progettati e stampati in 3D da Nōdo.','Explore Products':'Scopri i prodotti','Scroll to selected objects':'Scorri ai prodotti selezionati','Small things.':'Piccole cose.','A considered difference.':'Una differenza pensata con cura.','For the way you live,':'Per il tuo modo di vivere,','and the things you love.':'e per le cose che ami.','Useful by nature.':'Utili per natura.','A little different by design.':'Diversi, per scelta.','View all products':'Vedi tutti i prodotti',
